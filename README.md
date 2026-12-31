@@ -3,9 +3,11 @@
 
 `Welcome to my GitHub!`
 
-Data Analyst and Consultant <br/>
-Working at [The Information Lab](https://www.theinformationlab.co.uk/) <br/>
-Studied Geography at the University of Bristol, UK
+Data Analytics Consultant | Analytics Engineer
+
+Working at [The Information Lab](https://www.theinformationlab.co.uk/), building data solutions and developing my skills across analytics, automation and data engineering.
+
+BSc Geography graduate from the University of Bristol, UK.
 
 <br/>
 
