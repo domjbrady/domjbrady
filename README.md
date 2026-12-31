@@ -49,10 +49,10 @@ Awarded Client Champion of the Month: August 26
   <tr>
     <td valign="top" align="center">
       <h3>DataFam Rising Star 2026 🌟</h3>
-      <img src="https://raw.githubusercontent.com/roshkhan2000/roshkhan2000/main/asset%20image.png" width="30%" alt="DataFam Rising Star Badge"/>
+      <img width="30%" alt="image" src="https://github.com/user-attachments/assets/ec86742d-84cb-4085-9620-968d2dbcbc83" />
       <br>
-      <p><em>"Rosh shares educational vizzes, writes impactful blogs on Tableau Next, and is a bright spark in the community!"</em></p>
-      <p>Selected as one of <strong>82 Rising Stars</strong> across <strong>17 countries</strong> in the 5th cohort of the DataFam Rising Stars programme - recognising emerging talent in the Tableau & broader data community.</p>
+      <p>"Since beginning his Tableau Journey Dom has"<em>"created impressive, creative, and technical projects. It's great to see him earn his first Viz of the Day!"</em></p>
+      <p>Selected as one of <strong>82 Rising Stars</strong> across <strong>17 countries</strong> in the 5th cohort of the DataFam Rising Stars programme which recognises emerging talent in the Tableau & broader data community.</p>
       <p>
         📲 <a href="https://www.linkedin.com/posts/adammico_datafam-datafamrisingstars-activity-7435276137804488705-Y0D4"><strong>LinkedIn Post</strong></a>
         📝 <a href="https://adammico.medium.com/datafamrisingstars-2026-e4cb23b21c0b"><strong>Medium Article</strong></a>
