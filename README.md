@@ -6,7 +6,7 @@
  Working at [The Information Lab](https://www.theinformationlab.co.uk/) <br/>
  Studied Geography at the University of Bristol, UK
 <br/>
-## My Work in Data 
+## My Experience
 
 I started my career at The Information Lab as a Data Analytics Consultant in October 24. Here I completed 4-months of intensive training covering data fundamentals, Tableau, Power BI, Alteryx, SQL, and consulting skills. Since then, my highlights have included:
 <br/>
@@ -44,10 +44,13 @@ Awarded Client Champion of the Month: August 26
 <br>
 
 - Worked in Alteryx automation
-  - sped up workflows
-  - saved time
+  - Redeveloped a broad suite of legacy Alteryx workflows, reducing manual intervention and
+improving the stability of key data processes.
+  - Cut time wasted on resolving data entry errors and file drop-off issues, where individual
+workflow failures had previously taken over 20 hours per week to fix.
+ -Built an automated email alert system to speed up troubleshooting when data arrived in an
+unexpected format or reconciliations did not align.
 
-  
 </details>
 
 <details>
@@ -111,11 +114,11 @@ Currently I am leaning into data engineering, learning Snowflake, Databricks, DB
 </div>
 <br/> 
 
-## 📂 Some of my recent projects
+## 📂 Some personal projects
 
 | Project | Description | Skills / Softwares Used |
 |---------|-------------|-------------------------|
-| [GCP Serverless API Data Pipeline](https://github.com/roshkhan2000/GCP-Serverless-API-Data-Pipeline) | A pipeline that ingests API data hourly, stores it to blob storage, and loads it to a warehouse for analysis. | GCP, Python, REST API, Functions, Cloud Scheduler, Cloud Storage, BigQuery, SQL |
+| [GCP Serverless API Data Pipeline](https://github.com/roshkhan2000/GCP-Serverless-API-Data-Pipeline) | A pipeline that ingests API data hourly, stores it to blob storage, and loads it to a warehouse for analysis. | Python, VS Code |
 | [Leetcode](https://github.com/roshkhan2000/SQL-LeetCode) | A collection of 50+ Leetcode challenges solved. | SQL |
 | [OpenWeather API: Python & Azure](https://github.com/roshkhan2000/Azure-to-Blob-to-CSV-OpenWeatherMap-API-Python-Call) | A Python pipeline that fetches current weather data, timestamps it, stores raw and filtered JSON in Azure Blob Storage, and saves a local CSV. | Python, VS Code, Azure, Blob Storage |
 | [Ready, Set, Schema!](https://github.com/roshkhan2000/sql-olympics) | A pipeline that ingests a CSV file, loads it into a staging area, and materialises it as a table. This table is then transformed into multiple downstream dbt tables organised into bronze, silver, and gold models. | Snowflake, SQL, dbt, DDL DML, staging, data modelling |
