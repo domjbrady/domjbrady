@@ -104,21 +104,21 @@ Currently, I am leaning into data engineering, learning Snowflake, Databricks, d
 ## 🎓 Certifications
 
 <div align="center">
-  <a href="https://www.credly.com/badges/ae1ce0b7-5f24-430f-8ff4-ab88f00f5897/embedded">
+  <a href="https://www.credly.com/badges/a9fd660e-3457-475a-aa8b-371a84df95e3/public_url">
     <img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width="15%" alt="Certification badge">
   </a>
 
-  <a href="https://www.credly.com/badges/f85c0f79-943c-40d2-aeaf-7748b1ff873e/embedded">
+  <a href="https://www.credly.com/badges/a1d04cf8-be60-440b-9e6b-6f73aade68bd/public_url">
     <img src="https://images.credly.com/size/340x340/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png" width="15%" alt="Alteryx Designer Core">
   </a>
 
-  <a href="https://www.credly.com/badges/448b48aa-3e2f-41fc-ae39-e28e4e98ced5/embedded">
+  <a href="https://www.credly.com/badges/1a0af40e-7352-47f5-90df-f4175d8456f1/public_url">
     <img src="https://images.credly.com/size/340x340/images/de878f56-515d-40e5-b102-e667192c6f08/Certification_Designer_Advanced.png" width="15%" alt="Alteryx Designer Advanced">
   </a>
-
+<a href="https://achieve.snowflake.com/c4033cdb-f468-4d63-91f1-58da4e1f7c02#acc.dei4s9Nl">
   <img width="15%" alt="Certification badge" src="https://github.com/user-attachments/assets/17d18d9c-2af7-449e-bc2d-bc20e60711cf">
 
-  <a href="https://credentials.getdbt.com/f11588a1-8237-49f3-b6a4-17db2be67e93#acc.AkHQVzLp">
+  <a href="https://credentials.getdbt.com/3714b263-a40c-49d4-9069-0894a1021054#acc.lx9W0Qd7">
     <img src="https://templates.images.credential.net/16377649693790199922879811460604.png" width="15%" alt="dbt certification">
   </a>
 </div>
