@@ -71,7 +71,7 @@ Awarded Client Champion of the Month: August 26
 </table>
 </details>
 
-Alongside this, I’m increasingly focused on data engineering: learning Python, SQL, and core data engineering principles.
+Currently I am leaning into data engineering, learning Snowflake, Databricks, DBT, and core engineering principles.
 
 <br/>
 
@@ -82,10 +82,8 @@ Alongside this, I’m increasingly focused on data engineering: learning Python,
   <img src="https://img.shields.io/badge/SSMS-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/dbt-FF8200?style=for-the-badge&logo=dbt&logoColor=white" />
   <img src="https://img.shields.io/badge/Alteryx-00A3CC?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/power_automate-0067B8?style=for-the-badge&logo=microsoft&logoColor=black" />
   <img src="https://img.shields.io/badge/Tableau-0052CC?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  
 </div>
 <br/>
 
