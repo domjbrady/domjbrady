@@ -118,48 +118,36 @@ Currently I am leaning into data engineering, learning Snowflake, Databricks, DB
 
 | Project | Description | Skills / Softwares Used |
 |---------|-------------|-------------------------|
-| [GCP Serverless API Data Pipeline](https://github.com/roshkhan2000/GCP-Serverless-API-Data-Pipeline) | A pipeline that ingests API data hourly, stores it to blob storage, and loads it to a warehouse for analysis. | Python, VS Code |
-| [Leetcode](https://github.com/roshkhan2000/SQL-LeetCode) | A collection of 50+ Leetcode challenges solved. | SQL |
-| [OpenWeather API: Python & Azure](https://github.com/roshkhan2000/Azure-to-Blob-to-CSV-OpenWeatherMap-API-Python-Call) | A Python pipeline that fetches current weather data, timestamps it, stores raw and filtered JSON in Azure Blob Storage, and saves a local CSV. | Python, VS Code, Azure, Blob Storage |
-| [Ready, Set, Schema!](https://github.com/roshkhan2000/sql-olympics) | A pipeline that ingests a CSV file, loads it into a staging area, and materialises it as a table. This table is then transformed into multiple downstream dbt tables organised into bronze, silver, and gold models. | Snowflake, SQL, dbt, DDL DML, staging, data modelling |
-| [Preppin' Data Challenges](https://github.com/roshkhan2000/Preppin-Data) | A collection of 20+ Preppin' Data challenges solved. | SQL / Snowflake |
-| [Ready, Set, Schema! v2](https://github.com/roshkhan2000/Lego-Snowflake-Project) | A pipeline that ingests multiple CSVs, loads it into a staging area, and materialises it as a table with PKs, FKs, and ER diagram. These tables are modelled into a custom view for data analysis.  | DBeaver, Snowflake, staging, SQL, DDL, DML, data modelling |
+| [API Call Practice: UK Carbon Intensity](https://github.com/domjbrady/Carbon-API) | A small Python project that gets today's electricity carbon intensity data for Great Britain from an API and saves it to a CSV file. | Python, VS Code |
+
 
 ## 📊 Tableau Public
 <div align="center">
   
-`2x Viz Of The Day`<br> 
+`1x Viz Of The Day`<br> 
 
 
-[Gym Tracker | #VOTD](https://public.tableau.com/app/profile/roshaan.khan/viz/GymTracker/GymTracker) |
-[Kevin and Ken Doing Cool Stuff in Tableau | #VOTD](https://public.tableau.com/app/profile/roshaan.khan/viz/KevinandKenDoingCoolStuffinTableau/KevinandKenDoingCoolStuffinTableau) |
-[52 Weeks & 52 Charts of 2025](https://public.tableau.com/app/profile/roshaan.khan/viz/52Weeks52Chartsof2025/Dashboard) <br>
-[MakeOverMonday 2024 Week 52](https://public.tableau.com/static/images/Mo/MoM2024Wk52/Dashboard/4_3.png) |
-[MLB Hall of Famers Ranks](https://public.tableau.com/static/images/WO/WOW2022Week22MLBHallofFamersRanks/Dashboard1/4_3.png) <br>
-
-</div>
-<div align="center">
-  <a href="https://public.tableau.com/app/profile/roshaan.khan/viz/GymTracker/GymTracker">
-  <img src="https://github.com/user-attachments/assets/4d4b98e0-78b2-4455-8400-29c99f8800c6" width="32%">
-</a>
-  
-<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/KevinandKenDoingCoolStuffinTableau/KevinandKenDoingCoolStuffinTableau">
-  <img src="https://public.tableau.com/static/images/Ke/KevinandKenDoingCoolStuffinTableau/KevinandKenDoingCoolStuffinTableau/4_3.png" width="32%"> 
-</a>
-
-<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/52Weeks52Chartsof2025/Dashboard">
-  <img src="https://github.com/user-attachments/assets/3b06a83f-14bf-4d88-a94b-1a33aa068cd8" width="32%"/>
-</a>
+[The Discography of Julian Lage | #VOTD](https://public.tableau.com/app/profile/dom.brady/viz/TheDiscographyofJulianLage/DashboardV2) |
+[The State of Well-Being in OECD Nations](https://public.tableau.com/app/profile/dom.brady/viz/TheStateofWell-BeingintheOECD/Design2) |
+[Germany's Phantom Border](https://public.tableau.com/app/profile/dom.brady/viz/GermanysPhantomBorder/GermanysPhantomBorders) |<br>
+[The River Basins of South America](https://public.tableau.com/app/profile/dom.brady/viz/TheRiverBasinsofSouthAmerica/Dash_Image)) |
+[Canada's 2025 Election](https://public.tableau.com/app/profile/dom.brady/viz/CanadaElection2025/Dashboard1)|
+[Emergency Room Overview](https://public.tableau.com/app/profile/dom.brady/viz/EmergencyRoomOverview/ERDash)
 
 <br>
 
-<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/MoM2024Wk52/Dashboard">
-  <img src="https://public.tableau.com/static/images/Mo/MoM2024Wk52/Dashboard/4_3.png" width="32%">
-</a>
+</div>
 
-<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/WOW2022Week22MLBHallofFamersRanks/Dashboard1">
-  <img src="https://public.tableau.com/static/images/WO/WOW2022Week22MLBHallofFamersRanks/Dashboard1/4_3.png" width="32%">
-</a>
+ <div align="center">
+  <img src="https://github.com/user-attachments/assets/54f5c4a8-0f05-4dec-813c-3eeaad945770" width="32%" alt="Dashboard V2">
+  <img src="https://github.com/user-attachments/assets/31fe00c8-f473-4193-9ad9-ed120bc53ad5" width = "32%">
+  <img width="32%" alt="Germany&#39;s Phantom Borders (1)" src="https://github.com/user-attachments/assets/64aa4e0d-440d-467b-8a59-1cac6af05782" />
+  <img width="32%" alt="River Basins" src="https://github.com/user-attachments/assets/6ab58c4e-5d74-4d84-8d29-83f5a26c8709" />
+  <img width="32%" alt="Canada 2025 Elections" src="https://github.com/user-attachments/assets/9fd30827-8d1e-4a80-8d50-04bd6b0e8b55" />
+ <img width="32%" alt="ER Dash" src="https://github.com/user-attachments/assets/bc88856e-529a-445d-8814-263f71b95d26" />
+
+
+
 </div>
 <br>
 
