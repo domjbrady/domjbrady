@@ -39,7 +39,16 @@ Awarded Client Champion of the Month: August 26
 
   
 </details>
+<details>
+<summary> Major UK Defense Company </summary>
+<br>
 
+- Worked in Alteryx automation
+  - sped up workflows
+  - saved time
+
+  
+</details>
 
 <details>
   
