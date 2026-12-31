@@ -121,34 +121,66 @@ Currently I am leaning into data engineering, learning Snowflake, Databricks, DB
 | [API Call Practice: UK Carbon Intensity](https://github.com/domjbrady/Carbon-API) | A small Python project that gets today's electricity carbon intensity data for Great Britain from an API and saves it to a CSV file. | Python, VS Code |
 
 
-## 📊 Tableau Public
-<div align="center">
-  
-`1x Viz Of The Day`<br> 
 
+
+</div>
+
+## 📊 Tableau Public
+
+<div align="center">
+
+`1x Viz Of The Day`
 
 [The Discography of Julian Lage | #VOTD](https://public.tableau.com/app/profile/dom.brady/viz/TheDiscographyofJulianLage/DashboardV2) |
 [The State of Well-Being in OECD Nations](https://public.tableau.com/app/profile/dom.brady/viz/TheStateofWell-BeingintheOECD/Design2) |
-[Germany's Phantom Border](https://public.tableau.com/app/profile/dom.brady/viz/GermanysPhantomBorder/GermanysPhantomBorders) |<br>
-[The River Basins of South America](https://public.tableau.com/app/profile/dom.brady/viz/TheRiverBasinsofSouthAmerica/Dash_Image)) |
+[Germany's Phantom Border](https://public.tableau.com/app/profile/dom.brady/viz/GermanysPhantomBorder/GermanysPhantomBorders)|<br>
+[Emergency Room Overview](https://public.tableau.com/app/profile/dom.brady/viz/EmergencyRoomOverview/ERDash)|
 [Canada's 2025 Election](https://public.tableau.com/app/profile/dom.brady/viz/CanadaElection2025/Dashboard1)|
-[Emergency Room Overview](https://public.tableau.com/app/profile/dom.brady/viz/EmergencyRoomOverview/ERDash)
+[The River Basins of South America](https://public.tableau.com/app/profile/dom.brady/viz/TheRiverBasinsofSouthAmerica/Dash_Image)
+
+</div>
 
 <br>
 
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://public.tableau.com/app/profile/dom.brady/viz/TheDiscographyofJulianLage/DashboardV2">
+        <img src="https://github.com/user-attachments/assets/54f5c4a8-0f05-4dec-813c-3eeaad945770" width="100%" alt="The Discography of Julian Lage">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://public.tableau.com/app/profile/dom.brady/viz/TheStateofWell-BeingintheOECD/Design2">
+        <img src="https://github.com/user-attachments/assets/31fe00c8-f473-4193-9ad9-ed120bc53ad5" width="100%" alt="The State of Well-Being in OECD Nations">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://public.tableau.com/app/profile/dom.brady/viz/GermanysPhantomBorder/GermanysPhantomBorders">
+        <img src="https://github.com/user-attachments/assets/64aa4e0d-440d-467b-8a59-1cac6af05782" width="100%" alt="Germany's Phantom Border">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://public.tableau.com/app/profile/dom.brady/viz/EmergencyRoomOverview/ERDash">
+        <img src="https://github.com/user-attachments/assets/bc88856e-529a-445d-8814-263f71b95d26" width="100%" alt="Emergency Room Overview">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://public.tableau.com/app/profile/dom.brady/viz/CanadaElection2025/Dashboard1">
+        <img src="https://github.com/user-attachments/assets/9fd30827-8d1e-4a80-8d50-04bd6b0e8b55" width="100%" alt="Canada's 2025 Election">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://public.tableau.com/app/profile/dom.brady/viz/TheRiverBasinsofSouthAmerica/Dash_Image">
+        <img src="https://github.com/user-attachments/assets/6ab58c4e-5d74-4d84-8d29-83f5a26c8709" width="100%" alt="The River Basins of South America">
+      </a>
+    </td>
+  </tr>
+</table>
 
- <div align="center">
-  <img src="https://github.com/user-attachments/assets/54f5c4a8-0f05-4dec-813c-3eeaad945770" width="32%" alt="Dashboard V2">
-  <img src="https://github.com/user-attachments/assets/31fe00c8-f473-4193-9ad9-ed120bc53ad5" width = "32%">
-  <img width="32%" alt="Germany&#39;s Phantom Borders (1)" src="https://github.com/user-attachments/assets/64aa4e0d-440d-467b-8a59-1cac6af05782" />
-  <img width="32%" alt="River Basins" src="https://github.com/user-attachments/assets/6ab58c4e-5d74-4d84-8d29-83f5a26c8709" />
-  <img width="32%" alt="Canada 2025 Elections" src="https://github.com/user-attachments/assets/9fd30827-8d1e-4a80-8d50-04bd6b0e8b55" />
- <img width="32%" alt="ER Dash" src="https://github.com/user-attachments/assets/bc88856e-529a-445d-8814-263f71b95d26" />
-
-
-
-</div>
 <br>
 
 ## 📖 And why not read a blog or two?
