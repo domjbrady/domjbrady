@@ -133,7 +133,7 @@ Currently, I am leaning into data engineering, learning Snowflake, Databricks, d
 | Project | Description | Skills / Software Used |
 |---------|-------------|------------------------|
 | [API Call Practice: UK Carbon Intensity](https://github.com/domjbrady/Carbon-API) | A small Python project that retrieves Great Britain's electricity carbon intensity data from an API and saves it to a CSV file. | Python, VS Code |
-| [SQL Challenges](https://github.com/domjbrady/SQL-Prep) | A collection of self-created SQL challenges developed to prepare for the Data Engineering programme at The Information Lab. I used Snowflake to create the questions and test myself against a provided schema, practising for the live SQL interview. | Snowflake, SQL |
+| [SQL Challenges](https://github.com/domjbrady/SQL-Prep) | A collection of ~80 self-created SQL challenges developed to prepare for the Data Engineering programme at The Information Lab. I used Snowflake to create the questions and test myself against a provided schema, practising for the live SQL interview. | Snowflake, SQL |
 
 <br/>
 
