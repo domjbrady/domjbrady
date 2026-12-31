@@ -48,7 +48,7 @@ Awarded Client Champion of the Month: August 26
 improving the stability of key data processes.
   - Cut time wasted on resolving data entry errors and file drop-off issues, where individual
 workflow failures had previously taken over 20 hours per week to fix.
- -Built an automated email alert system to speed up troubleshooting when data arrived in an
+ - Built an automated email alert system to speed up troubleshooting when data arrived in an
 unexpected format or reconciliations did not align.
 
 </details>
