@@ -1,45 +1,42 @@
 # Hi there, I'm Dom <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> 
 
+`Welcome to my GitHub!`
+
  Data Analyst and Consultant <br/>
  Working at [The Information Lab](https://www.theinformationlab.co.uk/) <br/>
- Studied Biological Sciences at the University of Warwick, UK <br/>
- Currently learning more about SQL, Python, and Data Engineering <br/>
-
-`Welcome to my GitHub!`
+ Studied Geography at the University of Bristol, UK
 <br/>
-<br/>
+## My Work in Data 
 
-## 🚀 My Work in Data 
-
-I started my career in data at The Information Lab as a Data Analytics Consultant in Dec 24, completing 4-month training covering data fundamentals, Tableau, Power BI, Alteryx, SQL, and consulting skills. Since then, my highlights have included:
+I started my career at The Information Lab as a Data Analytics Consultant in October 24. Here I completed 4-months of intensive training covering data fundamentals, Tableau, Power BI, Alteryx, SQL, and consulting skills. Since then, my highlights have included:
 <br/>
 
 <details>
-<summary> Magic Circle Law Firm 📞 </summary>
+<summary>Magic Circle Law Firm</summary>
 <br>
   
-- Driving data enablement and scaling Tableau adoption:
-  - Delivered ~80 training videos and trained ~300 employees through instructor-led and self-paced learning
-  - Established doctor sessions, weekly Tableau challenges, and gamified dashboards to drive adoption
-  - Optimised dashboards and automated 8 data sources, cutting refresh times by 99%
+-Developed a data pipeline bringing together data from multiple source systems, including desk bookings, sensor platforms, locker usage, gate access, and departmental data.
 
-`Awarded Client Champion of the Month: August 26`
+Awarded Client Champion of the Month: August 26
 <div align="center">
- <img src="https://media.licdn.com/dms/image/v2/D4E10AQF6ozRc-L8Q5Q/ads-document-images_800/B4EaBINNhKJMAc-/1/1787917824635?e=1799884800&v=beta&t=Iq8QEDjWK_xBf2MeRV85m-vs90BHWKvajOnN2ybnWeM" width="30%"/>
-<img src="https://media.licdn.com/dms/image/v2/D4E10AQF6ozRc-L8Q5Q/ads-document-images_800/B4EaBINNhKJMAc-/2/1787917824635?e=1799884800&v=beta&t=kQ8FEzvK-GFeckjPCMy-9f2O8R4zK4bAx6YiG2Qru5U" width="24%"/>
-<img src="https://media.licdn.com/dms/image/v2/D4E10AQF6ozRc-L8Q5Q/ads-document-images_800/B4EaBINNhKJMAc-/4/1787917824635?e=1799884800&v=beta&t=bc5zqpLnmvcFwXTpojWYpWapyfQn0cb8iBSQsivnRI4" width="24%"/>
-<img src= "https://media.licdn.com/dms/image/v2/D4E10AQF6ozRc-L8Q5Q/ads-document-images_800/B4EaBINNhKJMAc-/5/1787917824635?e=1799884800&v=beta&t=7y9Mu71giIAP5BSBPtXe-LblkSl8OEPzR9_Y-Gl7Mnk" width="24%"/>
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/0db5fdd8-4e93-4999-8a80-dbd6afd6bb28" />
+<br>
+<img width="24%" alt="image" src="https://github.com/user-attachments/assets/e5c620f0-3b49-40cb-a885-18c1aa53d104" />
+<img width="24%" alt="image" src="https://github.com/user-attachments/assets/437d0e77-81bf-4a72-860d-e83d6fb40559" />
+<img width="24%" alt="image" src="https://github.com/user-attachments/assets/5757d415-5e84-4602-8f44-b773451a00ac" />
+<img width="24%" alt="image" src="https://github.com/user-attachments/assets/25406550-3a2f-4132-b7c7-6e8a54ad6453" />
 </div>
 
 </details>
 
 <details>
-<summary> Leading Healthcare Provider ❤️ </summary>
+<summary> Major UK Telecoms Company </summary>
 <br>
 
-- Partnering with the Finance team to build and support analytics from the ground up:
-  - Designed and delivered an end-to-end Power Automate (RPA), Alteryx, and Azure solution, reducing a 3-month manual annual process to a 7-hour automated workflow
-  - Enabled monthly, multi-million-pound, reporting for the first time
+- Worked as a CRO Analyst, using Google Analytics web traffic data to provide insights on website AB testing.
+  - Designed and delivered new Tableau dashboards, empowering stakeholders to self serve analysis
+  - Used BigQuery to provide further custom analysis for website experiments.
+
   
 </details>
 
