@@ -184,23 +184,35 @@ Currently I am leaning into data engineering, learning Snowflake, Databricks, DB
 
 <br>
 
-## 📖 And why not read a blog or two?
+## ✍️ And finally... some blogs!
 
-<img align="right" src="https://i.giphy.com/media/LmNwrBhejkK9EFP504/200w.webp" alt="Programmation" width="30%" />
+### Tableau
+- [How to highlight with a Parameter while maintaining base mark colours](https://www.thedataschool.co.uk/dominic-brady/how-to-highlight-with-a-parameter-while-maintaining-base-mark-colours/)
+- [Designing Tableau Dashboards for Users with Dyscalculia](https://www.thedataschool.co.uk/dominic-brady/dashboard-design-for-dyscalculia/)
+- [How to build a Beeswarm chart (no extensions needed!)](https://www.thedataschool.co.uk/dominic-brady/how-to-build-a-beeswarm-chart-no-extensions-needed/)
+- [How to create a KPI/Spark Line chart in Tableau](https://www.thedataschool.co.uk/dominic-brady/how-to-create-a-kpi-spark-line-chart-in-tableau/)
+- [Custom Sorting by Parameters in Tableau](https://www.thedataschool.co.uk/dominic-brady/custom-sorting-by-parameters-in-tableau/)
+- [How to make a flow map in Tableau](https://www.thedataschool.co.uk/dominic-brady/how-to-make-a-flow-map-in-tableau/)
+- [How to add a reset button to your drill down bar chart](https://www.thedataschool.co.uk/dominic-brady/how-to-add-a-reset-button-to-your-drill-down-bar-chart/)
+- [How to Create a Drill Down bar chart using parameter actions](https://www.thedataschool.co.uk/dominic-brady/how-to-create-a-drill-down-bar-chart-using-parameter-actions/)
 
-- [How to Build a Serverless API Data Pipeline on GCP](https://www.thedataschool.co.uk/rosh-khan/how-to-build-a-serverless-api-data-pipeline-on-gcp-part-1-2/)
-- [Load a CSV file into a Snfowflake Table using a Stage](https://www.thedataschool.co.uk/rosh-khan/how-to-load-a-csv-file-into-a-snowflake-table-using-a-stage/)
-- [dbt: How to Create Custom ID Fields](https://www.thedataschool.co.uk/rosh-khan/dbt-how-to-create-custom-id-fields-when-your-data-doesnt-come-with-one/)
-- [PowerShell: Batch convert .xlsx -> .xlsx](https://www.thedataschool.co.uk/rosh-khan/powershell-batch-convert-xlsb-xlsx/)
-- [Using Notion API with Alteryx](https://www.thedataschool.co.uk/rosh-khan/using-notion-api-with-alteryx/)
-- [Python String Functions Cheat Sheet for Beginners](https://www.thedataschool.co.uk/rosh-khan/python-string-functions-cheat-sheet-for-beginners/)
-- [Lateral Split_To_Table (Snowflake)](https://www.thedataschool.co.uk/rosh-khan/lateral-split_to_table-snowflake/)
-- [Qualify in SQL: A Cleaner Way to Filter Window Functions](https://www.thedataschool.co.uk/rosh-khan/qualify-in-sql/)
-<br>
+### SQL
+- [Preppin Data with SQL (2024 Week 4)](https://www.thedataschool.co.uk/dominic-brady/preppin-data-with-sql-2024wk4/)
+- [Preppin Data with SQL (2024 Week 3)](https://www.thedataschool.co.uk/dominic-brady/preppin-data-with-sql-2024wk3/)
+- [Preppin Data with SQL (2024 Week 2)](https://www.thedataschool.co.uk/dominic-brady/preppin-data-with-sql-2024wk1-2/)
+- [Preppin Data with SQL (2024 Week 1)](https://www.thedataschool.co.uk/dominic-brady/preppin-data-with-sql-2024wk1/)
 
-Check out all of my blogs: [Rosh Khan The Data School Blog](https://www.thedataschool.co.uk/blog/rosh-khan/)
-<br>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+### Data Engineering & APIs
+- [Using Alteryx to Connect to the Spotify API](https://www.thedataschool.co.uk/dominic-brady/untitled-178/)
+- [dbt Day Two: Exploring Sources, Tests, and Documentation](https://www.thedataschool.co.uk/dominic-brady/dbt-day-two-exploring-sources-tests-and-documentation/)
+- [dbt Day One: Initial Thoughts and First Models](https://www.thedataschool.co.uk/dominic-brady/dbt-day-1-2/)
+- [How to convert Eastings and Northings into Longitude and Latitude](https://www.thedataschool.co.uk/dominic-brady/how-to-convert-eastings-and-northings-into-longitude-and-latitude/)
+
+### Career
+- [My journey to The Data School London as a career changer](https://www.thedataschool.co.uk/dominic-brady/my-long-road-to-the-data-school-as-a-career-changer-2/)
+
+[View all posts on The Data School](https://www.thedataschool.co.uk/blog/dominic-brady/)
+
 
 <p align="center">
     <!-- Dribbble / Blog -->
