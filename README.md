@@ -21,8 +21,11 @@ I started my career at The Information Lab as a Data Analytics Consultant in Oct
 <summary>Magic Circle Law Firm</summary>
 <br>
 
-- Developed a data pipeline bringing together data from multiple source systems, including desk bookings, sensor platforms, locker usage, gate access and departmental data.
-- Awarded Client Champion of the Month: August 2026.
+- Developed a data pipeline integrating data from multiple source systems, including desk
+bookings, sensor platforms, locker usage, gate access, employee records and departmental
+data, creating a single source of truth for workplace analytics in the new 17-storey
+headquarters of the Magic Circle law firm
+- For this work I was awarded Client Champion of the Month: August 2026
 
 <div align="center">
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/0db5fdd8-4e93-4999-8a80-dbd6afd6bb28" />
