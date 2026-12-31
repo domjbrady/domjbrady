@@ -46,7 +46,7 @@ I started my career at The Information Lab as a Data Analytics Consultant in Oct
 </details>
 
 <details>
-<summary>Major UK Defence Company</summary>
+<summary>Leading UK Defence and Aerospace Company</summary>
 <br>
 
 - Worked on Alteryx automation.
