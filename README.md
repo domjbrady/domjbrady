@@ -1,23 +1,27 @@
+
 # Hi there, I'm Dom <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> 
 
 `Welcome to my GitHub!`
 
- Data Analyst and Consultant <br/>
- Working at [The Information Lab](https://www.theinformationlab.co.uk/) <br/>
- Studied Geography at the University of Bristol, UK
+Data Analyst and Consultant <br/>
+Working at [The Information Lab](https://www.theinformationlab.co.uk/) <br/>
+Studied Geography at the University of Bristol, UK
+
 <br/>
+
 ## My Experience
 
-I started my career at The Information Lab as a Data Analytics Consultant in October 24. Here I completed 4-months of intensive training covering data fundamentals, Tableau, Power BI, Alteryx, SQL, and consulting skills. Since then, my highlights have included:
-<br/>
+I started my career at The Information Lab as a Data Analytics Consultant in October 2024. I completed four months of intensive training covering data fundamentals, Tableau, Power BI, Alteryx, SQL and consulting skills. Since then, my highlights have included the following:
+
+<em>Select a section to expand</em>
 
 <details>
 <summary>Magic Circle Law Firm</summary>
 <br>
-  
--Developed a data pipeline bringing together data from multiple source systems, including desk bookings, sensor platforms, locker usage, gate access, and departmental data.
 
-Awarded Client Champion of the Month: August 26
+- Developed a data pipeline bringing together data from multiple source systems, including desk bookings, sensor platforms, locker usage, gate access and departmental data.
+- Awarded Client Champion of the Month: August 2026.
+
 <div align="center">
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/0db5fdd8-4e93-4999-8a80-dbd6afd6bb28" />
 <br>
@@ -30,31 +34,28 @@ Awarded Client Champion of the Month: August 26
 </details>
 
 <details>
-<summary> Major UK Telecoms Company </summary>
+<summary>Major UK Telecoms Company</summary>
 <br>
 
-- Worked as a CRO Analyst, using Google Analytics web traffic data to provide insights on website AB testing.
-  - Designed and delivered new Tableau dashboards, empowering stakeholders to self serve analysis
-  - Used BigQuery to provide further custom analysis for website experiments.
-
-  
-</details>
-<details>
-<summary> Major UK Defense Company </summary>
-<br>
-
-- Worked in Alteryx automation
-  - Redeveloped a broad suite of legacy Alteryx workflows, reducing manual intervention and
-improving the stability of key data processes.
-  - Cut time wasted on resolving data entry errors and file drop-off issues, where individual
-workflow failures had previously taken over 20 hours per week to fix.
- - Built an automated email alert system to speed up troubleshooting when data arrived in an
-unexpected format or reconciliations did not align.
+- Worked as a CRO Analyst, using Google Analytics web traffic data to provide insights into website A/B testing.
+- Designed and delivered new Tableau dashboards, empowering stakeholders to self-serve their analysis.
+- Used BigQuery to carry out further custom analysis of website experiments.
 
 </details>
 
 <details>
-  
+<summary>Major UK Defence Company</summary>
+<br>
+
+- Worked on Alteryx automation.
+- Redeveloped a broad suite of legacy Alteryx workflows, reducing manual intervention and improving the stability of key data processes.
+- Reduced time spent resolving data entry errors and file drop-off issues, where individual workflow failures had previously taken over 20 hours per week to fix.
+- Built an automated email alert system to speed up troubleshooting when data arrived in an unexpected format or reconciliations did not align.
+
+</details>
+
+<details>
+
 <summary>DataFam Rising Star 2026 🌟</summary>
 <br>
 <table style="border-collapse: collapse; margin: 0 auto;">
@@ -63,8 +64,8 @@ unexpected format or reconciliations did not align.
       <h3>DataFam Rising Star 2026 🌟</h3>
       <img width="30%" alt="image" src="https://github.com/user-attachments/assets/ec86742d-84cb-4085-9620-968d2dbcbc83" />
       <br>
-      <p>"Since beginning his Tableau Journey Dom has"<em>"created impressive, creative, and technical projects. It's great to see him earn his first Viz of the Day!"</em></p>
-      <p>Selected as one of <strong>82 Rising Stars</strong> across <strong>17 countries</strong> in the 5th cohort of the DataFam Rising Stars programme which recognises emerging talent in the Tableau & broader data community.</p>
+      <p>"Since beginning his Tableau Journey Dom has" <em>"created impressive, creative, and technical projects. It's great to see him earn his first Viz of the Day!"</em></p>
+      <p>Selected as one of <strong>82 Rising Stars</strong> across <strong>17 countries</strong> in the 5th cohort of the DataFam Rising Stars programme, which recognises emerging talent in the Tableau and broader data community.</p>
       <p>
         📲 <a href="https://www.linkedin.com/posts/adammico_datafam-datafamrisingstars-activity-7435276137804488705-Y0D4"><strong>LinkedIn Post</strong></a>
         📝 <a href="https://adammico.medium.com/datafamrisingstars-2026-e4cb23b21c0b"><strong>Medium Article</strong></a>
@@ -74,21 +75,28 @@ unexpected format or reconciliations did not align.
 </table>
 </details>
 
-Currently I am leaning into data engineering, learning Snowflake, Databricks, DBT, and core engineering principles.
+Currently, I am leaning into data engineering, learning Snowflake, Databricks, dbt and core engineering principles.
 
 <br/>
 
 ## 🛠️ Toolkit
 
+**Data Analytics & Visualisation**
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Alteryx-00A3CC?style=for-the-badge&logo=alteryx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tableau-0052CC?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</div>
+
+**Data Engineering & Databases**
+
 <div align="center">
   <img src="https://img.shields.io/badge/snowflake-28A0E5?style=for-the-badge&logo=snowflake&logoColor=white" />
-  <img src="https://img.shields.io/badge/SSMS-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Alteryx-00A3CC?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tableau-0052CC?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  
+  <img src="https://img.shields.io/badge/SSMS-4479A1?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </div>
+
 <br/>
 
 ## 🎓 Certifications
@@ -112,19 +120,18 @@ Currently I am leaning into data engineering, learning Snowflake, Databricks, DB
     <img src="https://templates.images.credential.net/16377649693790199922879811460604.png" width="15%" alt="dbt certification">
   </a>
 </div>
-<br/> 
+
+<br/>
 
 ## 📂 Some personal projects
 
-| Project | Description | Skills / Softwares Used |
-|---------|-------------|-------------------------|
-| [API Call Practice: UK Carbon Intensity](https://github.com/domjbrady/Carbon-API) | A small Python project that gets today's electricity carbon intensity data for Great Britain from an API and saves it to a CSV file. | Python, VS Code |
-| [SQL Challenges](https://github.com/domjbrady/SQL-Interview-Preperation)| This repository documents part of my preparation for the Data Engineering programme at The Information Lab, an extension course within my company. It reflects a practical, self-directed approach to learning and developing the technical skills required for a move into data engineering. | Snowflake, SQL |
+| Project | Description | Skills / Software Used |
+|---------|-------------|------------------------|
+| [API Call Practice: UK Carbon Intensity](https://github.com/domjbrady/Carbon-API) | A small Python project that retrieves Great Britain's electricity carbon intensity data from an API and saves it to a CSV file. | Python, VS Code |
+| [SQL Challenges](https://github.com/domjbrady/SQL-Prep) | A collection of self-created SQL challenges developed to prepare for the Data Engineering programme at The Information Lab. I used Snowflake to create the questions and test myself against a provided schema, practising for the live SQL interview. | Snowflake, SQL |
 
+<br/>
 
-
-
-</div>
 
 ## 📊 Tableau Public
 
@@ -211,24 +218,3 @@ Currently I am leaning into data engineering, learning Snowflake, Databricks, DB
 ### Career
 - [My journey to The Data School London as a career changer](https://www.thedataschool.co.uk/dominic-brady/my-long-road-to-the-data-school-as-a-career-changer-2/)
 
-<p align="center">
-
-  <!-- Tableau Public -->
-  <a href="https://public.tableau.com/app/profile/dom.brady/vizzes" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white"
-         height="50" alt="Tableau Public" title="Tableau Public" />
-  </a>
-
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/dom-brady-a93a68279/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-         height="50" alt="LinkedIn" title="LinkedIn" />
-  </a>
-
-  <!-- The Data School Blog -->
-  <a href="https://www.thedataschool.co.uk/blog/dominic-brady/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/The_Data_School_Blog-FF8C42?style=for-the-badge&logo=readme&logoColor=white"
-         height="50" alt="The Data School Blog" title="The Data School Blog" />
-  </a>
-
-</p>
