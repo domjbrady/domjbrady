@@ -211,34 +211,24 @@ Currently I am leaning into data engineering, learning Snowflake, Databricks, DB
 ### Career
 - [My journey to The Data School London as a career changer](https://www.thedataschool.co.uk/dominic-brady/my-long-road-to-the-data-school-as-a-career-changer-2/)
 
-[View all posts on The Data School](https://www.thedataschool.co.uk/blog/dominic-brady/)
-
-
 <p align="center">
-    <!-- Dribbble / Blog -->
-  <a href="https://public.tableau.com/app/profile/roshaan.khan/vizzes" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" width="50" height="50" alt="Dribbble" title="Tableau Public" />
-    </picture>
+
+  <!-- Tableau Public -->
+  <a href="https://public.tableau.com/app/profile/dom.brady/vizzes" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white"
+         height="50" alt="Tableau Public" title="Tableau Public" />
   </a>
 
   <!-- LinkedIn -->
-  <a href=" https://www.linkedin.com/in/dom-brady-a93a68279/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="50" height="50" alt="LinkedIn" title="LinkedIn" />
-    </picture>
+  <a href="https://www.linkedin.com/in/dom-brady-a93a68279/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+         height="50" alt="LinkedIn" title="LinkedIn" />
   </a>
 
-  <!-- Dribbble / Blog -->
+  <!-- The Data School Blog -->
   <a href="https://www.thedataschool.co.uk/blog/dominic-brady/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" width="50" height="50" alt="Dribbble" title="The Data School Blogs" />
-    </picture>
+    <img src="https://img.shields.io/badge/The_Data_School_Blog-FF8C42?style=for-the-badge&logo=readme&logoColor=white"
+         height="50" alt="The Data School Blog" title="The Data School Blog" />
   </a>
+
 </p>
