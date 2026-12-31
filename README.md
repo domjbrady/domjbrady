@@ -188,26 +188,8 @@ Check out all of my blogs: [Rosh Khan The Data School Blog](https://www.thedatas
     </picture>
   </a>
 
-  <!-- GitHub -->
-  <a href="https://www.github.com/roshkhan2000" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="50" height="50" alt="GitHub" title="GitHub" />
-    </picture>
-  </a>
-
-  <!-- Twitter/X -->
-  <a href="https://www.x.com/rosh_data" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="" height="50" alt="Twitter" title="Twitter" />
-    </picture>
-  </a>
-
   <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/rosh-k-/" target="_blank" rel="noreferrer">
+  <a href=" https://www.linkedin.com/in/dom-brady-a93a68279/" target="_blank" rel="noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
@@ -216,7 +198,7 @@ Check out all of my blogs: [Rosh Khan The Data School Blog](https://www.thedatas
   </a>
 
   <!-- Dribbble / Blog -->
-  <a href="https://www.thedataschool.co.uk/blog/rosh-khan/" target="_blank" rel="noreferrer">
+  <a href="https://www.thedataschool.co.uk/blog/dominic-brady/" target="_blank" rel="noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" />
